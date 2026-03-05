@@ -1,23 +1,22 @@
-using System;
 using UnityEngine;
-using Vector2 = System.Numerics.Vector2;
 
 public class TriggerScript : MonoBehaviour
 {
-    private Vector3 dist;
     public BoxCollider2D bc2d;
 
     public bool isObjectBelow;
-    private GameObject parent;
     public GameObject tempGO;
     public Transform objectBelow;
 
     public bool isFalling;
+    private Vector3 dist;
+    private GameObject parent;
 
 
     private Rigidbody2D rbParent;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private void Start()
     {
         isFalling = false;
         isObjectBelow = false;
@@ -27,27 +26,21 @@ public class TriggerScript : MonoBehaviour
     }
 
     // Update is called once per frame
-    void Update()
+    private void Update()
     {
         dist = parent.transform.position - new Vector3(0, 1, 0);
         bc2d.transform.position = dist;
-        
     }
 
-    
+
     private void OnTriggerEnter2D(Collider2D other)
     {
         isObjectBelow = true;
-        objectBelow = other.transform;
-        //Debug.Log(other.gameObject.transform.parent);
-
-        //&& other.transform.parent.name != transform.parent.parent.name
-        
+        if (!isFalling) objectBelow = other.transform;
     }
-    
+
     private void OnTriggerExit2D(Collider2D other)
     {
         isObjectBelow = false;
     }
 }
-
