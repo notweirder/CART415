@@ -21,18 +21,19 @@ public class VideoAssetSpawner : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        SpawnVideo();
+        SpawnVideoAssets();
     }
 
     
     
-    public void SpawnVideo()
+    public void SpawnVideoAssets()
     {
         //creates a video gameObject
         
         //creates an assetHolder within the video gameObject
         assetHolder = CreateAssetHolder("asset holder",this.transform);
 
+        
         //creates each of the sprites, sets their size and position
         SetAssetPositionSize(assetHolder, "heads",new Vector2(0.5f,0.5f),3);
         SetAssetPositionSize(assetHolder,"eyes",new Vector2(0.5f,0.525f),3);

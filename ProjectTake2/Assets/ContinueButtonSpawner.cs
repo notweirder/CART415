@@ -18,18 +18,21 @@ public class ContinueButtonSpawner : MonoBehaviour
     public void SpawnButton()
     { 
         spawnedButton = Instantiate(button,transform);
-      spawnedButton.GetComponent<Button>().onClick.AddListener(() =>
-      {
-          if (!parentText.IncrementText())
-          {
-              Destroy(this.transform.parent.gameObject);
-          }
-      });
+      // spawnedButton.GetComponent<Button>().onClick.AddListener(() =>
+      // {
+      //     if (!parentText.IncrementText())
+      //     {
+      //         Destroy(this.transform.parent.gameObject);
+      //     }
+      // });
+      //
+      // spawnedButton.GetComponent<Button>().onClick.AddListener(() =>
+      // {
+      //     VideoTimer.StartCoroutine(VideoTimer.IncrementProgressBar());});
+      // spawnedButton.GetComponent<Button>().onClick.AddListener(()=>{Destroy(spawnedButton);});
       
-      spawnedButton.GetComponent<Button>().onClick.AddListener(() =>
-      {
-          VideoTimer.StartCoroutine(VideoTimer.IncrementProgressBar());});
-      spawnedButton.GetComponent<Button>().onClick.AddListener(()=>{Destroy(spawnedButton);});
     }
+    
+    
 
 }

@@ -25,7 +25,7 @@ MonoBehaviour:
   m_MinSize: {x: 400, y: 100}
   m_MaxSize: {x: 32384, y: 16192}
   vertical: 0
-  controlID: 26904
+  controlID: 5771
   draggingID: 0
 --- !u!114 &2
 MonoBehaviour:
@@ -152,7 +152,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 100}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 26986
+  controlID: 5687
   draggingID: 0
 --- !u!114 &4
 MonoBehaviour:
@@ -178,7 +178,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 50}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 26987
+  controlID: 5688
   draggingID: 0
 --- !u!114 &5
 MonoBehaviour:
@@ -252,8 +252,7 @@ MonoBehaviour:
     m_ShowAllHits: 0
     m_SkipHidden: 0
     m_SearchArea: 1
-    m_Folders:
-    - Assets/Resources/VideoAssets
+    m_Folders: []
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -264,14 +263,14 @@ MonoBehaviour:
   m_StartGridSize: 64
   m_LastFolders: []
   m_LastFoldersGridSize: -1
-  m_LastProjectPath: /Users/ericwieder/Documents/CART415/ProjectTake2
+  m_LastProjectPath: /Users/ericwieder/Documents/GitHub/CART415/ProjectTake2
   m_LockTracker:
     m_IsLocked: 0
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: ae5b0000
     m_LastClickedID: 23470
-    m_ExpandedIDs: 3ae8ffffffffffff0000000006bc000054bc000056bc000058bc00005abc00008cbe0000dac70000
+    m_ExpandedIDs: ffffffff0000000042bc000044bc000046bc000048bc00004abc00004cbc0000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -298,23 +297,23 @@ MonoBehaviour:
       m_ResourceFile: 
   m_AssetTreeState:
     scrollPos: {x: 0, y: 0}
-    m_SelectedIDs: 94e0fdff
+    m_SelectedIDs: 
     m_LastClickedID: 0
-    m_ExpandedIDs: 3ae8ffffffffffff0000000006bc000054bc000056bc000058bc00005abc00008cbe0000dac70000
+    m_ExpandedIDs: ffffffff0000000042bc000044bc000046bc000048bc00004abc00004cbc000064cc000066cc000068cc00006acc0000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
-      m_Name: 
-      m_OriginalName: 
+      m_Name: IntStringEvent
+      m_OriginalName: IntStringEvent
       m_EditFieldRect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 0
         height: 0
-      m_UserData: 0
+      m_UserData: 53668
       m_IsWaitingForDelay: 0
       m_IsRenaming: 0
-      m_OriginalEventType: 11
+      m_OriginalEventType: 0
       m_IsRenamingFilename: 1
       m_TrimLeadingAndTrailingWhitespace: 0
       m_ClientGUIView: {fileID: 5}
@@ -326,8 +325,8 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs: 94e0fdff
-    m_LastClickedInstanceID: -139116
+    m_SelectedInstanceIDs: 
+    m_LastClickedInstanceID: 0
     m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs: c6230000
     m_RenameOverlay:
@@ -423,26 +422,26 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: 94e0fdff
-      m_LastClickedID: -139116
-      m_ExpandedIDs: 74ebfdff6cf0fdff3cf5fdfff4fcfdffa803feff8829feff7c5ffeff9471feff7a7efeff7ae0feff10fbffffbebb0000dcbb0000ecbb0000
+      m_SelectedIDs: 
+      m_LastClickedID: 0
+      m_ExpandedIDs: 3859ffffde8affff34b7ffff5ecaffff98caffffb0d2ffff10fbffffc2bb0000e0bb0000f2bb0000fabb0000
       m_RenameOverlay:
         m_UserAcceptedRename: 0
-        m_Name: 
-        m_OriginalName: 
+        m_Name: VideoSpawner
+        m_OriginalName: VideoSpawner
         m_EditFieldRect:
           serializedVersion: 2
           x: 0
           y: 0
           width: 0
           height: 0
-        m_UserData: 0
+        m_UserData: 48122
         m_IsWaitingForDelay: 0
         m_IsRenaming: 0
-        m_OriginalEventType: 11
+        m_OriginalEventType: 0
         m_IsRenamingFilename: 0
         m_TrimLeadingAndTrailingWhitespace: 0
-        m_ClientGUIView: {fileID: 0}
+        m_ClientGUIView: {fileID: 7}
       m_SearchString: 
     m_ExpandedScenes: []
     m_CurrenRootInstanceID: 0
@@ -536,7 +535,7 @@ MonoBehaviour:
   m_MinSize: {x: 100, y: 100}
   m_MaxSize: {x: 8096, y: 16192}
   vertical: 1
-  controlID: 26905
+  controlID: 5772
   draggingID: 0
 --- !u!114 &12
 MonoBehaviour:
@@ -1101,9 +1100,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 386.9139, y: 182.0627, z: -0.6041148}
+    m_Target: {x: 659.9573, y: 342.1634, z: -4.571657}
     speed: 2
-    m_Value: {x: 386.04797, y: 183.02063, z: -0.56282073}
+    m_Value: {x: 659.9573, y: 342.1634, z: -4.571657}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1153,9 +1152,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 104.23559
+    m_Target: 500.98965
     speed: 2
-    m_Value: 100.10621
+    m_Value: 500.98965
   m_Ortho:
     m_Target: 1
     speed: 2

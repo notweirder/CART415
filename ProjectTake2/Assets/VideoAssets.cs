@@ -19,7 +19,7 @@ public class VideoAssets : MonoBehaviour
     
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    void Awake()
     {
         SpriteDictionary = new Dictionary<string, Sprite[]>();
         SpriteDictionary.Add("heads", Resources.LoadAll<Sprite>("VideoAssets/Heads"));
@@ -38,8 +38,5 @@ public class VideoAssets : MonoBehaviour
     }
 
     // Update is called once per frame
-    void Update()
-    {
-        
-    }
+  
 }

@@ -11,7 +11,6 @@ public class VideoTextController : MonoBehaviour
 
     public int counter;
     
-    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
@@ -37,7 +36,6 @@ public class VideoTextController : MonoBehaviour
             text.text = textLog[counter];
             return true;
         }
-
         return false;
     }
 }
